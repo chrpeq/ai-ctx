@@ -1,0 +1,7 @@
+{
+  // VS Code writes JSONC: comments and trailing commas are legal here.
+  "editor.fontSize": 14,
+  "chat.useClaudeMdFile": false, /* Copilot would otherwise load CLAUDE.md as well */
+  "files.exclude": { "**/.cache": true, },
+  "terminal.integrated.defaultProfile.linux": "bash // not a comment",
+}
