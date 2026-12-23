@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "scan": [["/srv/projects", 2]],
+  "direct": ["/u/tester", "/u/tester/.claude", "/u/tester/.codex", "/u/tester/.copilot", "/u/tester/.gemini"],
+  "allowed": {
+    "/u/tester/.claude/CLAUDE.md": {"role": "generated", "reason": "ai-ctx shim"},
+    "/u/tester/.codex/AGENTS.md": {"role": "generated", "reason": "ai-ctx shim"},
+    "/u/tester/.copilot/copilot-instructions.md": {"role": "generated", "reason": "ai-ctx shim"},
+    "/u/tester/.gemini/GEMINI.md": {"role": "managed", "reason": "Antigravity guard; ai-ctx check verifies its bytes"},
+    "/srv/projects/app/AGENTS.md": {"role": "reviewed", "sha256": "61a8571327950b320cf1941cb026b2b066b48c3cac75e3a69973a6ae4224c701", "reason": "project build notes"},
+    "/srv/projects/app/CLAUDE.md": {"role": "reviewed", "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49", "reason": "imports AGENTS.md only"}
+  },
+  "forbidden": ["/srv/projects/GEMINI.md"],
+  "citationSources": ["/srv/projects/app/AGENTS.md"],
+  "foreignMarkers": ["# Team AI rules"],
+  "claudeImportsAgents": true,
+  "memoryRoots": ["/u/tester/.claude/projects"]
+}
